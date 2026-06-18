@@ -1,0 +1,48 @@
+div{
+    margin: 20px;
+    padding: 20px;
+}
+.t{
+    font-size: 24px;
+    font-style: italic;
+    color: rgb(23, 217, 23);
+}
+.e{
+    text-decoration: line-through;
+}
+.r{
+    font-weight: bold;
+    background-color: yellow;
+}
+.d{
+    text-decoration: underline;
+}
+h1{
+    color: red;
+}
+ul{
+    color: brown;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+}
+.yellow{
+    background-color: yellow;
+    color: brown;
+    letter-spacing: 5px;
+    word-spacing: 5px;
+}
+.normal{
+    color: brown;
+    font-size: 20px;
+}
+.small{
+    color: brown;
+    font-size: 10px;
+}
+.italic{
+    color: brown;
+}
+a{
+    background-color: yellow;
+    color: brown;
+}
